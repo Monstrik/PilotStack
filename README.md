@@ -5,6 +5,12 @@ Overview
 - Terraform: a no-cloud, safe demo using the null provider and a local-exec to show `plan`/`apply` without needing credentials.
 - Vue 3 + TypeScript (Vite): minimal SPA that calls the Python API and displays the response.
 
+Why is Terraform here?
+- Purpose: to demonstrate infrastructure-as-code basics (init/plan/apply/destroy) in a completely safe, no‑cloud setup alongside a small API and web app. It’s part of the “polyglot” idea for this repo.
+- Safety: the Terraform config uses only the `null` provider with a local-exec that echoes a message. It does not touch any real infrastructure or require credentials.
+- Optional: you can ignore it if you only care about the API or the web app. It’s isolated under `terraform-null/`.
+- Learn more: see terraform-null/README.md for usage and details.
+
 Project Structure
 ```
 .
