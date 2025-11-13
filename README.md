@@ -68,3 +68,10 @@ Notes
 - Keep the Flask dev server and Vite dev server running simultaneously for the full demo.
 - This repo avoids external cloud resources to be safe-by-default. You can adapt the Terraform module to target a cloud provider if desired.
 # PilotStack
+
+
+Tracking policy
+- We track only source, configuration, and documentation files.
+- We do not track lockfiles or real environment files. Examples that are ignored: `package-lock.json`, `yarn.lock`, `pnpm-lock.yaml`, `.terraform.lock.hcl`, `Pipfile.lock`, `poetry.lock`, `.env`, `.env.local`, `.env.*.local`.
+- Build outputs and caches are ignored (e.g., `node_modules/`, `dist/`, `.vite/`, `__pycache__/`, `*.pyc`, `.terraform/`, `*.tfstate`).
+- Example env files like `web-vue-ts/.env.example` remain tracked.

@@ -1,0 +1,24 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors/IDE
+.idea/
+.vscode/
+
+# Python virtualenv at repo root (if used)
+.venv/
+
+# macOS metadata in subfolders
+**/.DS_Store
+
+# Source-only policy: ignore lockfiles and real env files globally
+**/package-lock.json
+**/yarn.lock
+**/pnpm-lock.yaml
+**/.terraform.lock.hcl
+**/Pipfile.lock
+**/poetry.lock
+
+**/.env
+**/.env.*.local
